@@ -1,7 +1,8 @@
 # Portfolio Optimization — Mean-Variance QP on Nifty 50 + Gold
 
 > **OR-II Course Project** · IIT Kharagpur · Industrial & Systems Engineering  
-> N Sanjay · R S Kavinraj · Sumith M
+>Done By:
+>Nalluri Sanjay | R S Kavinraj | Sumith M
 
 ---
 
